@@ -1,0 +1,10 @@
+/target/
+*/target/**
+main.tar.gz
+/cloudnav/
+*/cloudnav/** 
+/cloudnav_old/
+*/cloudnav_old/**
+dump 
+static
+.env

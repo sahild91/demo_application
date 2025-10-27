@@ -1,0 +1,13 @@
+[Unit]
+Description=Socat TCP Forwarding Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/socat TCP4-LISTEN:80,fork TCP4:localhost:8000
+Restart=always
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target
+
